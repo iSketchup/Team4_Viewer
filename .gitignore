@@ -1,0 +1,113 @@
+
+# ==========================================
+# ROS 2 JAZZY - PYTHON WORKSPACE
+# ==========================================
+
+# ------------------------------------------
+# COLCON BUILD OUTPUT
+# ------------------------------------------
+build/
+install/
+log/
+
+# ------------------------------------------
+# PYTHON CACHE
+# ------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Python packaging
+dist/
+build/
+*.egg
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# ------------------------------------------
+# ROS 2 GENERATED FILES
+# ------------------------------------------
+*.rosinstall
+*.bag
+*.db3
+*.mcap
+*.metadata.yaml
+
+# ROS logs
+ros_logs/
+*.log
+
+# ROS 2 runtime
+.colcon/
+COLCON_IGNORE
+
+# ------------------------------------------
+# TESTING & COVERAGE
+# ------------------------------------------
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+test-results/
+junit.xml
+
+# ------------------------------------------
+# IDEs & EDITORS
+# ------------------------------------------
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains (PyCharm / Rider)
+.idea/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ------------------------------------------
+# OS FILES
+# ------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ------------------------------------------
+# TEMPORARY FILES
+# ------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.orig
+*.old
+
+# ------------------------------------------
+# ENVIRONMENT & SECRETS
+# ------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.yaml
+
+# ------------------------------------------
+# USER-SPECIFIC CONFIGURATION
+# ------------------------------------------
+*.local.yaml
+*.local.yml
