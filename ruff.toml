@@ -1,0 +1,14 @@
+line-length = 99
+
+[lint]
+select = ["E", "F", "W", "D", "Q", "I"]
+ignore = ["D100", "D104"]
+
+[lint.flake8-quotes]
+inline-quotes = "single"
+
+[lint.pydocstyle]
+convention = "pep257"
+
+[format]
+quote-style = "single"
