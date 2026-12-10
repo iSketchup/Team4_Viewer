@@ -16,7 +16,7 @@ setup(
     maintainer='sketch',
     maintainer_email='kalulu@gmx.at',
     description='TODO: Package description',
-    license='MIT',
+    license='TODO: License declaration',
     extras_require={
         'test': [
             'pytest',
@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'motor_controller = motor_controller.motor_controller:main',
         ],
     },
 )
