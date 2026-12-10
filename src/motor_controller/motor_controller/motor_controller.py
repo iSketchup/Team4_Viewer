@@ -18,7 +18,6 @@ class motor_controller(Node):
             Twist, '/cmd_vel_key', self.on_cmd, 10)
 
     def on_cmd(self, msg):
-        self.get_logger().info(str(msg))
 
         out = TwistStamped()
         out.header.stamp = self.get_clock().now().to_msg()
