@@ -1,5 +1,7 @@
-﻿using Avalonia.Controls;
+﻿using Avalonia;
+using Avalonia.Controls;
 using Avalonia.Media;
+using map_viewer.Models;
 
 namespace map_viewer.Views;
 
@@ -8,6 +10,9 @@ namespace map_viewer.Views;
 /// </summary>
 public class MapControl : Control
 {
+    private readonly GridMap _map = TestMap.CreateSmallMap();
+    private readonly int CellSize = 40;
+    
     /// <summary>
     /// Wählt die Farbe für den Wert einer Zelle.
     /// </summary>
@@ -23,4 +28,26 @@ public class MapControl : Control
             return Brushes.Black;
         return Brushes.DarkOrchid; // TODO: Graustufen für Werte zwischen 0 und 100
     }
+
+    /// <summary>
+    /// Zeichnet den Inhalt. Avalonia ruft diese Funktion selbst auf.
+    /// </summary>
+    /// <param name="context">Zeichenfläche</param>
+    public override void Render(DrawingContext context)
+    {
+        base.Render(context);
+        
+        for (int y = 0; y < _map.Height; y++)
+        {
+            for (int x = 0; x < _map.Width; x++)
+            {
+                int value = _map.GetCell(x, y);
+                
+                // x, y, Breite, Höhe in Pixel
+                context.FillRectangle(GetBrush(value), new Rect(x*CellSize, y*CellSize, CellSize, CellSize));
+            }
+        }
+    }
+    
+    
 }
