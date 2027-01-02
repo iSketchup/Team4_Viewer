@@ -10,8 +10,8 @@ namespace map_viewer.Views;
 /// </summary>
 public class MapControl : Control
 {
-    private readonly GridMap _map = TestMap.CreateSmallMap();
-    private readonly int CellSize = 40;
+    private readonly GridMap _map = TestMap.CreateRoomMap();
+    private readonly int _cellSize = 20;
     
     /// <summary>
     /// Wählt die Farbe für den Wert einer Zelle.
@@ -44,7 +44,7 @@ public class MapControl : Control
                 int value = _map.GetCell(x, y);
                 
                 // x, y, Breite, Höhe in Pixel
-                context.FillRectangle(GetBrush(value), new Rect(x*CellSize, y*CellSize, CellSize, CellSize));
+                context.FillRectangle(GetBrush(value), new Rect(x*_cellSize, y*_cellSize, _cellSize, _cellSize));
             }
         }
     }
