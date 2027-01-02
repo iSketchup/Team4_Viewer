@@ -22,7 +22,8 @@ public static class TestMap
     }
 
     /// <summary>
-    /// Erstellt eine 20x20 Testkarte die einen Raum abbildet
+    /// Erstellt eine 24x16 Testkarte die zwei Räume und einen Gang mit Wände und Möbel abbildet.
+    /// Die Kartendaten wurden mit Claude (KI) erstellt.
     /// </summary>
     /// <returns>Die fertige Raumkarte</returns>
     public static GridMap CreateRoomMap()
